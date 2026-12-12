@@ -23,7 +23,6 @@ To create a 3D assembly model of a Flanged Coupling using Autodesk Fusion 360 by
 ## Output
 <img width="1917" height="951" alt="flanged coupling" src="https://github.com/user-attachments/assets/b3f43a6d-7cf1-43cb-bc35-62f9b4ed7953" />
 
-https://a360.co/4AEXEvs
 
 ## Result
 The 3D model of the Flanged Coupling was successfully designed and assembled using Autodesk Fusion 360.
